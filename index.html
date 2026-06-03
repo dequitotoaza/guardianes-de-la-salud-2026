@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Guardianes de la Salud - Competencia ETS PRO</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="particles"></div>
+
+<!-- PANTALLA INICIAL -->
+
+<section id="startScreen" class="screen active">
+
+<div class="card start-card">
+
+<h1>🩺 GUARDIANES DE LA SALUD</h1>
+
+<h2>COMPETENCIA EDUCATIVA SOBRE ETS</h2>
+
+<p class="description">
+Demuestra cuánto sabes sobre las Enfermedades de Transmisión Sexual.
+Responde las preguntas antes de que se acabe el tiempo.
+</p>
+
+<div class="topics">
+
+<div class="topic">✅ ETS</div>
+
+<div class="topic">✅ Formas de transmisión</div>
+
+<div class="topic">✅ Síntomas más comunes</div>
+
+<div class="topic">✅ Consecuencias de no tratarlas</div>
+
+<div class="topic">✅ Prevención</div>
+
+</div>
+
+<div class="student">
+👨‍🎓 Proyecto realizado por:
+<b>Brithany Torres</b>
+</div>
+
+<button id="startBtn">
+🚀 INICIAR COMPETENCIA
+</button>
+
+</div>
+
+</section>
+
+<!-- JUEGO -->
+
+<section id="gameScreen" class="screen">
+
+<div class="game-card">
+
+<div class="header">
+
+<div class="box">
+🏆 Puntos
+<br>
+<span id="score">0</span>
+</div>
+
+<div class="box">
+❤️ Vidas
+<br>
+<span id="lives">3</span>
+</div>
+
+<div class="box">
+⏰ Tiempo
+<br>
+<span id="timer">15</span>
+</div>
+
+</div>
+
+<div class="progress-container">
+<div id="progressBar"></div>
+</div>
+
+<div class="question-counter">
+
+Pregunta
+<span id="currentQuestion">1</span>
+de
+<span id="totalQuestions">12</span>
+
+</div>
+
+<h2 id="question">
+Pregunta aquí...
+</h2>
+
+<div id="answers">
+
+</div>
+
+</div>
+
+</section>
+
+<!-- RESULTADOS -->
+
+<section id="resultScreen" class="screen">
+
+<div class="result-card">
+
+<h1>🏁 COMPETENCIA FINALIZADA</h1>
+
+<div id="medal">
+🥉
+</div>
+
+<h2 id="finalScore">
+0 puntos
+</h2>
+
+<p id="finalMessage">
+Resultado
+</p>
+
+<div class="stats">
+
+<div class="stat">
+🏆
+<h3>Puntuación</h3>
+<p id="finalPoints">0</p>
+</div>
+
+<div class="stat">
+🎯
+<h3>Preguntas</h3>
+<p>12</p>
+</div>
+
+<div class="stat">
+❤️
+<h3>Vidas</h3>
+<p id="remainingLives">0</p>
+</div>
+
+</div>
+
+<button onclick="location.reload()">
+🔄 JUGAR DE NUEVO
+</button>
+
+</div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
